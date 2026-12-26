@@ -19,3 +19,7 @@ You need Rust. There are no other dependencies. Type `help`, `news` or `goals` t
 [MANUAL.md](MANUAL.md) has the instruction set and a first-evening walkthrough.
 
 **Spoilers:** `src/tests.rs` contains a working exploit for every bug.
+
+## License
+
+[MIT](LICENSE)
